@@ -1,20 +1,20 @@
 {
-  "name": "rpaframework_pdf",
-  "package": "rpaframework-pdf",
-  "version": "1.0.0",
-  "title": "مكتبة rpaframework_pdf — مكتبة RPA للغة APL للغة APL",
-  "description": "مكتبة RPA للغة APL. كلمات عربية للغة APL تلف حزمة RPA.",
-  "entry": "rpaframework_pdf_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "rpaframework-pdf"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "rpaframework_pdf"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-rpaframework_pdf"
+ "name": "rpaframework_pdf",
+ "package": "rpaframework-pdf",
+ "version": "1.0.0",
+ "title": "مكتبة rpaframework_pdf للغة APL",
+ "description": "مكتبة RPA للغة APL. كلمات عربية للغة APL تلف حزمة RPA.",
+ "entry": "rpaframework_pdf_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "rpaframework-pdf"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "rpaframework_pdf"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-rpaframework_pdf"
 }
